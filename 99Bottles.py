@@ -1,13 +1,11 @@
 def firstVerse(count, bottleTense):
-    firstVerse = "%s %s of beer on the wall, %s %s of beer." % (count, bottleTense, count, bottleTense)
-    print(firstVerse)
+    print(f"{count} {bottleTense} of beer on the wall, {count} {bottleTense} of beer.")
 
 def secondVerse(count, bottleTense):
-    secondVerse = "Take one down and pass it around, %s %s of beer on the wall!\n" % (count, bottleTense)
-    print(secondVerse)
+    print(f"Take one down and pass it around, {count} {bottleTense} of beer on the wall!\n")
 
-def lyrics():
-    count = 99
+def lyrics(start_count=99):
+    count = start_count
     bottleTense = "bottles"
 
     while count > 1:
@@ -29,5 +27,5 @@ def lyrics():
     count = "No more"
     firstVerse(count, bottleTense)
     print("Go to the store and buy some more, 99 bottles of beer on the wall!\n")
-
+    
 lyrics()
