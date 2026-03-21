@@ -11,7 +11,7 @@ dimeWrapper = 50
 quarterWrapper = 40
 
 print("Welcome to the Coin Estimator!")
-print("Please enter the weight of your: ")
+print("Please enter the weight of your coins:")
 
 pennies = float(input("Pennies: "))
 nickels = float(input("Nickels:" ))
