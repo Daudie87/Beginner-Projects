@@ -15,8 +15,7 @@ while True:
         print(statement)
     else:
         print(not_statement)
-
-    count = input("\nWould you like to go again? (y/n) ")
+count = input("\nWould you like to go again? (y/n): ")
     if count == 'n':
         break
 
