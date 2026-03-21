@@ -2,8 +2,7 @@ from random import randint
 
 responses = ["Yes", "No", "Probably", "Maybe", "I don't think so", "Perhaps",
              "It's possible", "Yes, I think so"]
-
-print("Welcome to the Magic 8 ball!")
+print("Welcome to the Magic 8 Ball!")
 
 while True:
     question = input("Ask me a question: ")
